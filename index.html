@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hotel Search">
+    <meta name="author" content="Honey Chauhan">
+    <title>Hotel Search</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header id="header">
+        <div class="container navbar">
+            <h2 class="logo">Hotel Search</h2>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search by hotel name or location..."
+            >
+        </div>
+    </header>
+
+    <main>
+
+        <section class="container city-section">
+            <button class="city-btn" data-city="Ahmedabad">Ahmedabad</button>
+            <button class="city-btn" data-city="Bengaluru">Bengaluru</button>
+            <button class="city-btn" data-city="Chennai">Chennai</button>
+            <button class="city-btn" data-city="Delhi">Delhi</button>
+            <button class="city-btn" data-city="Goa">Goa</button>
+            <button class="city-btn" data-city="Gurgaon">Gurgaon</button>
+            <button class="city-btn" data-city="Hyderabad">Hyderabad</button>
+            <button class="city-btn" data-city="Jaipur">Jaipur</button>
+            <button class="city-btn" data-city="Kolkata">Kolkata</button>
+            <button class="city-btn" data-city="Mumbai">Mumbai</button>
+            <button class="city-btn" data-city="Noida">Noida</button>
+            <button class="city-btn" data-city="Pune">Pune</button>
+            <button class="city-btn" id="showAllBtn">All Hotels</button>
+        </section>
+
+        <section class="container filter-section">
+
+            <select id="priceFilter">
+                <option value="">Price</option>
+                <option value="low">Low to High</option>
+                <option value="high">High to Low</option>
+            </select>
+
+            <select id="ratingFilter">
+                <option value="">Rating</option>
+                <option value="5">5 ★</option>
+                <option value="4">4 ★ & Above</option>
+                <option value="3">3 ★ & Above</option>
+                <option value="2">2 ★ & Above</option>
+            </select>
+
+        </section>
+
+        <section class="container">
+
+           <div id="loader" class="hidden">
+    <div class="spinner"></div>
+</div>
+
+            <div id="errorMessage" class="hidden">
+                Something went wrong.
+            </div>
+
+            <div id="hotelContainer"></div>
+
+        </section>
+
+    </main>
+
+    <footer id="footer">
+        <div class="container">
+            <p>&copy; 2025 Hotel Search</p>
+        </div>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
